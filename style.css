@@ -1,0 +1,26 @@
+*{
+    margin : 0;
+    padding : 0;
+}
+
+body{
+    background-color: white
+}
+
+header{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    height: 50px;
+}
+
+.head{
+    color: rgb(18, 58, 119);
+    font-size: 50px;
+}
+
+#head2{
+    margin-top: 15px;
+    font-size: 25px;
+    color: rgb(211, 124, 17);
+}
